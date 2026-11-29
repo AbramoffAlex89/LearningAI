@@ -1,0 +1,2 @@
+# LearningAI
+Testing AI power
